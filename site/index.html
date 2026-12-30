@@ -256,7 +256,12 @@ td{vertical-align:top}
 .halle-foot p{font-size:1.1rem;max-width:46ch}
 .halle-foot .specs{margin-top:22px;font:500 .9rem/1.6 var(--display);letter-spacing:.12em;text-transform:uppercase;color:#8A7A60}
 .halle-foot .backing{margin-top:10px;font-size:.95rem;color:var(--grey)}
-@media (max-width:820px){.halle-foot{grid-template-columns:minmax(0,1fr)}}
+.halle-foot.with-film{grid-template-columns:minmax(0,1fr) minmax(0,340px);align-items:center}
+.halle-foot .btn{margin-top:28px}
+.film{margin:0}
+.film video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:var(--navy);object-fit:cover}
+.film figcaption{margin-top:12px;font-size:.95rem;color:var(--grey)}
+@media (max-width:820px){.halle-foot,.halle-foot.with-film{grid-template-columns:minmax(0,1fr)}.film{max-width:340px}}
 
 /* Partenaires */
 .partners h2{margin-bottom:32px;font-size:clamp(2.2rem,5vw,3.8rem)}
@@ -535,12 +540,16 @@ footer a:hover{color:var(--sand);border-color:var(--sand)}
   <section class="halle pad" id="halle" aria-labelledby="halle-t">
     <div class="wrap">
       <h2 id="halle-t">Une halle de beach <span>pour Genève</span></h2>
-      <div class="halle-foot">
+      <div class="halle-foot with-film">
         <div>
           <p>Lausanne, Berne, Bâle et Zurich permettent déjà de jouer au beach toute l’année. Nous voulons que Genève ait aussi sa halle, et nous en discutons avec la Ville de Genève.</p>
           <p class="backing">Avec le soutien de Swiss Volley, de Swiss Volley Région Genève, de Genève Chênois Volley et du Beach-Volley Club Vernier Genève.</p>
+          <a class="btn dark" href="https://docs.google.com/forms/d/e/1FAIpQLSeWDNy5I-B_juNFQEbNyqMqJkR6HpJY4TYPpLruDv0-t3bitA/viewform" target="_blank" rel="noopener">Devenir membre · gratuit</a>
         </div>
-        <div><a class="btn dark" href="https://docs.google.com/forms/d/e/1FAIpQLSeWDNy5I-B_juNFQEbNyqMqJkR6HpJY4TYPpLruDv0-t3bitA/viewform" target="_blank" rel="noopener">Devenir membre · gratuit</a></div>
+        <figure class="film">
+          <video controls playsinline preload="none" poster="img/halle-film.jpg" width="720" height="1280" aria-label="Film sur le projet de halle de Beach Halle Genève"><source src="video/halle-geneve.mp4" type="video/mp4"><a href="video/halle-geneve.mp4">Voir la vidéo</a></video>
+          <figcaption>Le projet de halle en vidéo, 2 min 46</figcaption>
+        </figure>
       </div>
       <figure class="endorse">
         <img src="img/soutiens/quentin_metral_2.jpg" alt="Quentin Métral sur le sable" loading="lazy">
